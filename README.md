@@ -151,7 +151,7 @@ target/debug/rustdesk
 Or, if you're running a release executable:
 
 ```sh
-target/release/rustdesk 
+target/release/rustdesk
 ```
 
 Please ensure that you run these commands from the root of the RustDesk repository, or the application may not find the required resources. Also note that other cargo subcommands such as `install` or `run` are not currently supported via this method as they would install or run the program inside the container instead of the host.
@@ -170,7 +170,7 @@ Please ensure that you run these commands from the root of the RustDesk reposito
 - **[src/platform](https://github.com/rustdesk/rustdesk/tree/master/src/platform)**: platform specific code
 - **[flutter](https://github.com/rustdesk/rustdesk/tree/master/flutter)**: Flutter code for desktop and mobile
 
-## Screenshots
+## Screenshots 
 
 ![Connection Manager](https://github.com/rustdesk/rustdesk/assets/28412477/db82d4e7-c4bc-4823-8e6f-6af7eadf7651)
 
